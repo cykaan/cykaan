@@ -1,16 +1,26 @@
-## Hi there 👋
+![Brug standing on a little isometric city](brug-banner.png)
 
-<!--
-**cykaan/cykaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Kaan
 
-Here are some ideas to get you started:
+**Building lightweight 3D & gamedev tools, hand in hand with AI.**
+*3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![X](https://img.shields.io/badge/X-@themightybok-000000?logo=x&logoColor=white)](https://x.com/themightybok)
+[![forma-tr](https://img.shields.io/badge/forma--tr-Turkish--first%20Forma%20fork-f7a8c4?logo=github&logoColor=white)](https://github.com/cykaan/forma-tr)
+[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org)
+
+## About Me
+
+I'm not a classic coder. I design tools, decide where they're going, and build them together with AI (Claude). My goal: lightweight, faster alternatives to heavy, widely used creative software — tools that make people's work easier.
+
+## Current Focus
+
+- **forma-tr** — a Turkish-first fork of [Forma](https://github.com/wrong-nebula/forma), the Rust rewrite of Blender's modeling for AI agents. Adding Turkish support and filling gaps like animation.
+- **Fl0wers** — a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. *(coming soon)*
+
+## Key Projects
+
+| Project | What it is | Status |
+|---|---|---|
+| [forma-tr](https://github.com/cykaan/forma-tr) | Turkish-first Forma fork | 🔨 active |
+| Fl0wers | Rust level engine · MIT / Apache-2.0 | 🌱 early |
