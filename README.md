@@ -16,6 +16,7 @@ I'm not a classic coder. I design tools, decide where they're going, and build t
 ## Current Focus
 
 - **forma-tr** — a Turkish-first fork of [Forma](https://github.com/wrong-nebula/forma), the Rust rewrite of Blender's modeling for AI agents. Adding Turkish support and filling gaps like animation.
+- **kipir** — an animation companion tool for forma-tr, bringing models to life. Works side by side with forma-tr through .glb files. *(coming soon)*
 - **Fl0wers** — a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. *(coming soon)*
 
 ## Key Projects
@@ -23,4 +24,5 @@ I'm not a classic coder. I design tools, decide where they're going, and build t
 | Project | What it is | Status |
 |---|---|---|
 | [forma-tr](https://github.com/cykaan/forma-tr) | Turkish-first Forma fork | 🔨 active |
+| kipir | Animation companion for forma-tr | 🌱 early |
 | Fl0wers | Rust level engine · MIT / Apache-2.0 | 🌱 early |
