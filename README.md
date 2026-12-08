@@ -1,6 +1,6 @@
 ![Brug standing on a little isometric city](brug-banner.png)
 
-🎵 [**Damn, it feels good to be me**](https://youtu.be/1Y0Ou6z7rFM)
+ [**Damn, it feels good to be me**](https://youtu.be/1Y0Ou6z7rFM)
 
 # Kaan
 
@@ -28,9 +28,9 @@ I'm also a contributor to upstream [Forma](https://github.com/wrong-nebula/forma
 
 | Project | What it is | License | Status |
 |---|---|---|---|
-| [forma-tr](https://github.com/cykaan/forma-tr) | Turkish-first Forma fork | GPL-3.0-or-later | 🔨 active |
-| kımıltı | Animation companion for forma-tr | AGPL-3.0-or-later | 🌱 early |
-| Fl0wers | Rust level engine | AGPL-3.0-or-later | 🌱 early |
+| [forma-tr](https://github.com/cykaan/forma-tr) | Turkish-first Forma fork | GPL-3.0-or-later |  active |
+| kımıltı | Animation companion for forma-tr | AGPL-3.0-or-later |  early |
+| Fl0wers | Rust level engine | AGPL-3.0-or-later |  early |
 
 ## Open Source & Contributing
 
