@@ -1,5 +1,7 @@
 ![Brug standing on a little isometric city](brug-banner.png)
 
+🎵 [**Damn, it feels good to be me**](https://youtu.be/1Y0Ou6z7rFM)
+
 # Kaan
 
 **Building lightweight 3D & gamedev tools, hand in hand with AI.**
