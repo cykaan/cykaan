@@ -1,10 +1,10 @@
-![Brug in a black and yellow city at night](banner-night.png)
+![Brug in a sunset city](banner-sunset.svg)
 
 🎵 [**Damn, it feels good to be me**](https://youtu.be/1Y0Ou6z7rFM)
 
-<a href="https://cykaan.github.io"><img src="decode-night3.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
+<a href="https://cykaan.github.io"><img src="decode-sunset.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
 
-<p align="center"><a href="https://cykaan.github.io"><img src="decode-btn-night3.svg" alt="Decode" height="78"></a></p>
+<p align="center"><a href="https://cykaan.github.io"><img src="decode-btn-sunset.svg" alt="Decode" height="78"></a></p>
 
 # KAAN · cykaan
 
@@ -12,12 +12,12 @@
 Building 3D & gamedev tools, hand in hand with AI.
 *3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.*
 
-[![X](https://img.shields.io/badge/X-@themightybok-FFD400?logo=x&logoColor=black&labelColor=000000)](https://x.com/themightybok)
-[![forma-tr](https://img.shields.io/badge/forma--tr-sculta%20fork-FFD400?logo=github&logoColor=white&labelColor=000000)](https://github.com/cykaan/forma-tr)
-[![Rust](https://img.shields.io/badge/Rust-FFD400?logo=rust&logoColor=black&labelColor=000000)](https://www.rust-lang.org)
-[![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-FFD400?labelColor=000000)](https://www.gnu.org/licenses/agpl-3.0.html)
+[![X](https://img.shields.io/badge/X-@themightybok-FFBE6A?logo=x&logoColor=black&labelColor=2B1D3F)](https://x.com/themightybok)
+[![forma-tr](https://img.shields.io/badge/forma--tr-sculta%20fork-FFBE6A?logo=github&logoColor=white&labelColor=2B1D3F)](https://github.com/cykaan/forma-tr)
+[![Rust](https://img.shields.io/badge/Rust-FFBE6A?logo=rust&logoColor=black&labelColor=2B1D3F)](https://www.rust-lang.org)
+[![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-FFBE6A?labelColor=2B1D3F)](https://www.gnu.org/licenses/agpl-3.0.html)
 
-## 🌙 The Vibe
+## 🌅 The Vibe
 
 Not a classic coder. I design the tools, set the direction and build them together with AI (Claude) — calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.
 
