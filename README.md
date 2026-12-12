@@ -33,9 +33,8 @@ Also a contributor to upstream [sculta](https://github.com/wrong-nebula/sculta) 
 
 - **Persistent in a Pocket** — a PC strategy game in Unreal Engine 5: slot-machine luck meets Warband-style battles in an alternate-history Turkey.
 - **DropWatch** — a fast stock & drop watcher for US shops with a desktop app: pick what you collect, it builds the watchlist.
-- **Hediye Ligi** — a 3D football simulation for TikTok LIVE where viewers' gifts change the match.
 - **Scorbarian** — a match info & analysis app for football and basketball fans.
-- **Brugbot** — a multi-agent AI trading bot, running in paper mode.
+- **Brugbot** — a multi-agent AI trading bot.
 
 ## 🗂️ The Roster
 
@@ -46,9 +45,8 @@ Also a contributor to upstream [sculta](https://github.com/wrong-nebula/sculta) 
 | Fl0wers | Rust level engine | AGPL-3.0-or-later | 🌱 early |
 | Persistent in a Pocket | PC strategy game (UE5) | private | 🟡 active |
 | DropWatch | Stock & drop watcher | private | 🟡 active |
-| Hediye Ligi | TikTok LIVE football simulation | private | 🟡 active |
 | Scorbarian | Match info & analysis app | private | 🟡 active |
-| Brugbot | Multi-agent AI trading bot (paper) | private | ⚫ paused |
+| Brugbot | Multi-agent AI trading bot | private | ⚫ paused |
 
 ## 🤝 Open Source
 
