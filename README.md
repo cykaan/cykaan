@@ -8,7 +8,7 @@
 
 # KAAN · cykaan
 
-**Late nights. Lightweight tools.**
+**Young, wild & free. Lightweight tools.**
 Building 3D & gamedev tools, hand in hand with AI.
 *3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.*
 
