@@ -2,9 +2,9 @@
 
 🎵 [**Damn, it feels good to be me**](https://youtu.be/1Y0Ou6z7rFM)
 
-<a href="https://cykaan.github.io"><img src="decode.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
+<a href="https://cykaan.github.io"><img src="decode-night.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
 
-<p align="center"><a href="https://cykaan.github.io"><img src="decode-button.svg" alt="Decode" height="58"></a></p>
+<p align="center"><a href="https://cykaan.github.io"><img src="decode-btn.svg" alt="Decode" height="58"></a></p>
 
 # KAAN · cykaan
 
