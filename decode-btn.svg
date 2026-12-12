@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="58" viewBox="0 0 240 58" role="img" aria-label="Decode">
+<rect x="1.5" y="1.5" width="237" height="55" rx="12" fill="#FFD400" stroke="#000" stroke-width="3"/>
+<rect x="1.5" y="1.5" width="237" height="55" rx="12" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="2.4s" repeatCount="indefinite"/></rect>
+<text x="120" y="38" text-anchor="middle" font-family="Courier New,Courier,monospace" font-size="24" font-weight="bold" fill="#000" letter-spacing="3">DECODE</text>
+</svg>
