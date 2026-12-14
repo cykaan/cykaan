@@ -20,9 +20,7 @@ Building 3D & gamedev tools, hand in hand with AI.
 
 ## 🌅 The Vibe
 
-Not a classic coder. I design the tools, set the direction and build them together with AI (Claude) — calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.
-
-Under the hood: a growing kit of my own private skills — custom instructions and workflows I built — that teach the AI how I work, so every project starts from the same playbook.
+Not a classic coder. I design the tools, set the direction and build them together with AI (Claude), running on a growing kit of my own private skills — custom instructions and workflows that teach it how I work, so every project starts from the same playbook. Calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.
 
 Also an open-source contributor: 40+ merged PRs and counting — see **🛠️ Giving Back** below.
 
