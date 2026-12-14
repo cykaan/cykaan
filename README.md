@@ -20,44 +20,29 @@ Not a coder by trade, a builder by habit. I design the tools and ship them with 
 
 ## 🌅 The Vibe
 
-Not a classic coder. I design the tools, set the direction and build them together with AI, running on a growing kit of my own private skills (custom instructions and workflows that teach it how I work), so every project starts from the same playbook. Calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.
-
-Also an open-source contributor: 40+ merged PRs and counting. See **🛠️ Giving Back** below.
+Every project runs on a growing kit of my own private skills: custom instructions and workflows that teach the AI how I work, so each one starts from the same playbook. Calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.
 
 ## 🟡 On The Board
 
-- **forma-tr**: a Turkish-first fork of [sculta](https://github.com/wrong-nebula/sculta) (formerly Forma), the pure-Rust 3D modeling engine for AI agents. Turkish support, plus the gaps like animation.
+- **forma-tr**: a Turkish-first fork of [sculta](https://github.com/wrong-nebula/sculta) (formerly Forma), the pure-Rust 3D modeling engine for AI agents, with extras like Turkish 3D text. *(active)*
 - **kımıltı (kimilti)**: an animation companion for forma-tr that brings models to life, working side by side through .glb files. *(coming soon)*
-- **Fl0wers**: a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. *(coming soon)*
+- **Fl0wers**: a Rust scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. *(coming soon)*
 - **Rust game engine** *(untitled)*: a very fast engine that plays the .glb output of forma-tr, Fl0wers and kımıltı, with animation, physics and particle effects, on desktop, phone and web. Describe a game in plain words, approve the recipe, it builds it. *(early)*
 
 ## 🎮 Also Cooking
 
-- **Persistent in a Pocket**: a PC strategy game in Unreal Engine 5, where slot-machine luck meets Warband-style battles in an alternate-history Turkey.
-- **DropWatch**: a fast stock & drop watcher for US shops with a desktop app. Pick what you collect and it builds the watchlist. Now growing card tools too, like photo-based card grading and "grading deals" that spot raw cards worth sending to grading.
-- **Scorbarian**: a match info & analysis app for football and basketball fans.
-- **Brugbot**: a multi-agent AI trading bot.
-
-## 🗂️ The Roster
-
-| Project | What it is | License | Status |
-|---|---|---|---|
-| [forma-tr](https://github.com/cykaan/forma-tr) | Turkish-first sculta fork | GPL-3.0-or-later | 🟡 active |
-| kımıltı | Animation companion for forma-tr | AGPL-3.0-or-later | 🌱 early |
-| Fl0wers | Rust level engine | AGPL-3.0-or-later | 🌱 early |
-| Rust game engine | Fast .glb game engine | undecided | 🌱 early |
-| Persistent in a Pocket | PC strategy game (UE5) | private | 🟡 active |
-| DropWatch | Stock & drop watcher | private | 🟡 active |
-| Scorbarian | Match info & analysis app | private | 🟡 active |
-| Brugbot | Multi-agent AI trading bot | private | ⚫ paused |
+- **Persistent in a Pocket**: a PC strategy game in Unreal Engine 5, where slot-machine luck meets Warband-style battles in an alternate-history Turkey. *(active)*
+- **DropWatch**: a fast stock & drop watcher for US shops with a desktop app. Pick what you collect and it builds the watchlist. Now growing card tools too, like photo-based card grading and "grading deals" that spot raw cards worth sending in. *(active)*
+- **Scorbarian**: a match info & analysis app for football and basketball fans. *(active)*
+- **Brugbot**: a multi-agent AI trading bot. *(paused)*
 
 ## 🛠️ Giving Back
 
-Fixing real bugs in other people's open-source projects, in batches.
+Merged fixes so far, sent in batches.
 
 | Project | What I fix |
 |---|---|
-| [sculta](https://github.com/wrong-nebula/sculta) | the Rust 3D modeling engine for AI agents (formerly Forma): geometry, import/export, CLI |
+| [sculta](https://github.com/wrong-nebula/sculta) | 3D modeling: geometry, import/export, CLI |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | security scanner rules: XSS, path traversal, open redirect, weak ciphers, JWT |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | overnight AI-agent runner: rate-limit parsing, config checks, secret redaction |
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter in Rust: parser errors |
