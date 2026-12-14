@@ -1,5 +1,3 @@
-![Brug in a sunset city](banner-sunset.svg)
-
 🎵 [**Daaaaaaaamn, it feels good to be a me**](https://youtu.be/1Y0Ou6z7rFM)
 
 <a href="https://cykaan.github.io"><img src="decode-sunset4.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
