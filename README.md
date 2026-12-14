@@ -9,8 +9,8 @@
 # KAAN // cykaan
 
 **Young, wild & free.**
-I build lightweight 3D tools, a fast Rust game engine, games and apps, hand in hand with AI. In between, I fix bugs in other people's open-source projects.
-*Hafif 3D araçlar, hızlı bir Rust oyun motoru, oyunlar ve uygulamalar geliştiriyorum, yapay zekâyla el ele. Arada başkalarının açık kaynak projelerindeki hataları düzeltiyorum.*
+Not a coder by trade, a builder by habit. I design the tools and ship them with AI: 3D software, a Rust game engine, games and apps. When I'm not building my own, I'm fixing bugs in open source.
+*Meslekten kodcu değilim, alışkanlıktan üreticiyim. Araçları ben tasarlıyorum, yapay zekâyla hayata geçiriyorum: 3D yazılımlar, Rust oyun motoru, oyunlar ve uygulamalar. Kendi projelerimle uğraşmadığımda açık kaynakta hata kovalıyorum.*
 
 [![X](https://img.shields.io/badge/X-@themightybok-FFBE6A?logo=x&logoColor=black&labelColor=2B1D3F)](https://x.com/themightybok)
 [![forma-tr](https://img.shields.io/badge/forma--tr-sculta%20fork-FFBE6A?logo=github&logoColor=white&labelColor=2B1D3F)](https://github.com/cykaan/forma-tr)
