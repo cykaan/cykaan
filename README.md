@@ -14,7 +14,8 @@ Not a coder by trade, a builder by habit. I design the tools and ship them with 
 [![forma-tr](https://img.shields.io/badge/forma--tr-sculta%20fork-FFBE6A?logo=github&logoColor=white&labelColor=2B1D3F)](https://github.com/cykaan/forma-tr)
 [![Rust](https://img.shields.io/badge/Rust-FFBE6A?logo=rust&logoColor=black&labelColor=2B1D3F)](https://www.rust-lang.org)
 [![Merged PRs](https://img.shields.io/github/issues-search?query=author%3Acykaan%20is%3Apr%20is%3Amerged%20-user%3Acykaan&label=merged%20PRs&color=FFBE6A&labelColor=2B1D3F&logo=github&logoColor=white)](https://github.com/pulls?q=author%3Acykaan+is%3Apr+is%3Amerged+-user%3Acykaan)
-[![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-FFBE6A?labelColor=2B1D3F)](https://www.gnu.org/licenses/agpl-3.0.html)
+[![Fl0wers](https://img.shields.io/github/v/release/cykaan/fl0wers?label=Fl0wers&color=FFBE6A&labelColor=2B1D3F&logo=github&logoColor=white)](https://github.com/cykaan/fl0wers)
+[![kımıltı](https://img.shields.io/badge/k%C4%B1m%C4%B1lt%C4%B1-open%20source-FFBE6A?logo=github&logoColor=white&labelColor=2B1D3F)](https://github.com/cykaan/kimilti)
 
 ## 🌅 The Vibe
 
@@ -23,8 +24,8 @@ Every project runs on a growing kit of my own private skills: custom instruction
 ## 🟡 On The Board
 
 - **forma-tr**: a Turkish-first fork of [sculta](https://github.com/wrong-nebula/sculta) (formerly Forma), the pure-Rust 3D modeling engine for AI agents, with extras like Turkish 3D text. *(active)*
-- **kımıltı (kimilti)**: an animation companion for forma-tr that brings models to life, working side by side through .glb files. *(coming soon)*
-- **Fl0wers**: a Rust scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. *(coming soon)*
+- **[kımıltı](https://github.com/cykaan/kimilti)** (kimilti): a tiny headless animation tool for AI agents. Give it a short script and it adds keyframe motion to forma-tr .glb scenes. *(open source)*
+- **[Fl0wers](https://github.com/cykaan/fl0wers)**: a tiny Rust engine that builds game levels from real map data (OpenStreetMap, street photos, terrain), with buildings that follow their real shapes. First release out: [v0.8.0](https://github.com/cykaan/fl0wers/releases/tag/v0.8.0). *(open source)*
 - **Rust game engine** *(untitled)*: a very fast engine that plays the .glb output of forma-tr, Fl0wers and kımıltı, with animation, physics and particle effects, on desktop, phone and web. Describe a game in plain words, approve the recipe, it builds it. *(early)*
 
 ## 🎮 Also Cooking
@@ -48,7 +49,7 @@ Merged fixes so far, sent in batches.
 
 ## 🤝 Open Source
 
-kımıltı and Fl0wers will be free and open source under **AGPL-3.0-or-later**: anyone can use, study and improve them, and every improved copy, even one offered as an online service, must stay open too. Contributions will be welcome once the repos open, under a simple contributor agreement (CLA). Commercial licenses are available on request. The project names stay with the projects.
+[kımıltı](https://github.com/cykaan/kimilti) and [Fl0wers](https://github.com/cykaan/fl0wers) are open source under **MIT OR Apache-2.0**: use them, study them, build on them, ship them. Issues and pull requests are welcome; each repo has a CONTRIBUTING guide. The project names stay with the projects.
 
 ---
 
