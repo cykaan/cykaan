@@ -45,7 +45,6 @@ Merged fixes so far, sent in batches.
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | security scanner rules: XSS, path traversal, open redirect, weak ciphers, JWT |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | overnight AI-agent runner: rate-limit parsing, config checks, secret redaction |
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter in Rust: parser errors |
-| [RustGIS](https://github.com/opengeos/RustGIS), [craft-libs](https://github.com/storytold/craft-libs) | in review |
 
 ## 🤝 Open Source
 
