@@ -1,6 +1,6 @@
 🎵 [**Daaaaaaaamn, it feels good to be a me**](https://youtu.be/1Y0Ou6z7rFM)
 
-<a href="https://cykaan.github.io"><img src="decode-sunset4.svg" alt="Kaan (cykaan): Building lightweight 3D and gamedev tools, hand in hand with AI." width="100%"></a>
+<a href="https://cykaan.github.io"><img src="decode-sunset5.svg" alt="Kaan (cykaan): a builder by habit, making light 3D tools and a Rust game engine with AI." width="100%"></a>
 
 <p align="center"><a href="https://cykaan.github.io"><img src="decode-btn-sunset.svg" alt="Decode" height="78"></a></p>
 
@@ -31,13 +31,6 @@ Every project runs on a growing kit of my own private skills: custom instruction
 - **[Brug Bonks](https://github.com/cykaan/brug)**: an AI code reviewer for GitHub. It reads every push and pull request, comments on the line that is wrong, and bonks one villager per bug. Live on the [GitHub Marketplace](https://github.com/marketplace/actions/brug-bonks). *(open source)*
 - **[Tellforge](https://github.com/cykaan/tellforge)** (formerly Rustreal): tell it the game, it forges it. A tiny, fast Rust game engine that builds browser games from plain words (Turkish, English or Ukrainian) on real maps, with no AI model, using what Sculta-TR, Fl0wers and kımıltı make. *(open source)*
 - **[rust2rattle](https://github.com/cykaan/rust2rattle)**: gets a Rust project ready for Rattle. It moves the code that touches the outside world into a thin shell and keeps the pure core provable. Built next to [rattle-tr](https://github.com/cykaan/rattle-tr), my Turkish fork of the language. *(open source)*
-
-## 🎮 Also Cooking
-
-- **Persistent in a Pocket**: a PC strategy game in Unreal Engine 5, where slot-machine luck meets Warband-style battles in an alternate-history Turkey. *(active)*
-- **DropWatch**: a fast stock & drop watcher for US shops with a desktop app. Pick what you collect and it builds the watchlist. Now growing card tools too, like photo-based card grading and "grading deals" that spot raw cards worth sending in. *(active)*
-- **Scorbarian**: a match info & analysis app for football and basketball fans. *(active)*
-- **Brugbot**: a multi-agent AI trading bot. *(paused)*
 
 ## 🛠️ Giving Back
 
