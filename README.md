@@ -26,7 +26,7 @@ Every project runs on a growing kit of my own private skills: custom instruction
 ## 🟡 On The Board
 
 - **[Sculta-TR](https://github.com/cykaan/sculta-tr)** (formerly forma-tr): a Turkish-first fork of [sculta](https://github.com/wrong-nebula/sculta) (formerly Forma), the pure-Rust 3D modeling engine for AI agents, with extras like Turkish 3D text. *(active)*
-- **[kımıltı](https://github.com/cykaan/kimilti)** (kimilti): a tiny headless animation tool for AI agents. A few lines of Turkish or English text bring a .glb scene to life: doors and cameras, and game characters that walk, fight, take cover, drive cars and ride horses. It plays Mixamo clips too. [v1.0.0](https://github.com/cykaan/kimilti/releases/tag/v1.0.0) is out. *(open source)*
+- **[kımıltı](https://github.com/cykaan/kimilti)** (kimilti): a tiny headless animation tool for AI agents. A few lines of Turkish or English text bring a .glb scene to life: doors and cameras, and game characters that walk, fight, take cover, drive cars and ride horses. It plays Mixamo clips too. Latest release: [v1.0.1](https://github.com/cykaan/kimilti/releases/tag/v1.0.1). *(open source)*
 - **[Fl0wers](https://github.com/cykaan/fl0wers)**: a tiny Rust engine that builds game levels from real map data (OpenStreetMap, street photos, terrain), with buildings that follow their real shapes. Lately: stadiums, airfields, railway crossings, power lines, playgrounds, cemeteries and the rooftops of Turkish blocks of flats. Latest release: [v0.11.0](https://github.com/cykaan/fl0wers/releases/tag/v0.11.0). *(open source)*
 - **[Brug Bonks](https://github.com/cykaan/brug)**: an AI code reviewer for GitHub. It reads every push and pull request, comments on the line that is wrong, and bonks one villager per bug. Live on the [GitHub Marketplace](https://github.com/marketplace/actions/brug-bonks). *(open source)*
 - **[Tellforge](https://github.com/cykaan/tellforge)** (formerly Rustreal): tell it the game, it forges it. A tiny, fast Rust game engine that builds browser games from plain words (Turkish, English or Ukrainian) on real maps, with no AI model, using what Sculta-TR, Fl0wers and kımıltı make. *(open source)*
@@ -41,13 +41,16 @@ Merged fixes so far, sent in batches.
 | [sculta](https://github.com/wrong-nebula/sculta) | 3D modeling: geometry, import/export, CLI |
 | [safe-anything](https://github.com/erkamyaman/safe-anything) | security scanner rules: XSS, path traversal, open redirect, weak ciphers, JWT |
 | [sleepytoken](https://github.com/erkamyaman/sleepytoken) | overnight AI-agent runner: rate-limit parsing, config checks, secret redaction |
+| [rustify](https://github.com/erkamyaman/rustify) | porting app to Rust, run by run: replays, failed-case review, keyboard and screen-reader use |
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter in Rust: parser errors |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI-slop detector rules: HTML read in any case, focus-ring false alarms |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | piece-by-piece rewrite to Rust: Python environment reads it missed |
+| [Amber](https://github.com/amber-lang/amber) | language that compiles to Bash, Ksh and Zsh: Ksh output, `~` in import paths |
 | [gpui-kit](https://github.com/longbridge/gpui-kit), [nsh](https://github.com/longbridge/nsh) | Rust desktop and native UI frameworks: text input, number stepping, CSS units and colors |
 | [rustfs](https://github.com/rustfs/rustfs) | S3-compatible storage: trusted-proxy IP checks |
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | native Teams client: CalDAV meeting times and organizers |
 | [RustGIS](https://github.com/opengeos/RustGIS) | GIS data readers: GPX and GeoRSS details |
+| [baco-scanner](https://github.com/CodeAtCode/baco-scanner) | security scanner: documentation corrections |
 
 ## 🤝 Open Source
 
