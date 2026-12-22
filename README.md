@@ -2,7 +2,7 @@
 
 <a href="https://cykaan.github.io"><img src="decode-brug.svg" alt="Kaan (cykaan): a builder by habit, making light 3D tools and a Rust game engine with AI." width="100%"></a>
 
-<p align="center"><a href="https://cykaan.github.io"><img src="decode-btn-sunset.svg" alt="Decode" height="78"></a></p>
+<p align="center"><a href="https://cykaan.github.io"><img src="decode-btn-brug.svg" alt="Decode" height="78"></a></p>
 
 # KAAN // cykaan
 
@@ -26,13 +26,15 @@ Every project runs on a growing kit of my own private skills: custom instruction
 ## 🟡 On The Board
 
 - **[Sculta-TR](https://github.com/cykaan/sculta-tr)** (formerly forma-tr): a Turkish-first fork of [sculta](https://github.com/wrong-nebula/sculta) (formerly Forma), the pure-Rust 3D modeling engine for AI agents, with extras like Turkish 3D text. *(active)*
-- **[kımıltı](https://github.com/cykaan/kimilti)** (kimilti): a tiny headless animation tool for AI agents. A few lines of Turkish or English text bring a .glb scene to life: doors and cameras, and game characters that walk, fight, take cover, drive cars and ride horses. It plays Mixamo clips too. Latest release: [v1.0.1](https://github.com/cykaan/kimilti/releases/tag/v1.0.1). *(open source)*
-- **[Fl0wers](https://github.com/cykaan/fl0wers)**: a tiny Rust engine that builds game levels from real map data (OpenStreetMap, street photos, terrain), with buildings that follow their real shapes. Lately: stadiums, airfields, railway crossings, power lines, playgrounds, cemeteries and the rooftops of Turkish blocks of flats. Latest release: [v0.11.0](https://github.com/cykaan/fl0wers/releases/tag/v0.11.0). *(open source)*
+- **[kımıltı](https://github.com/cykaan/kimilti)** (kimilti): a tiny headless animation tool for AI agents. A few lines of Turkish or English text bring a .glb scene to life: doors and cameras, and game characters that walk, fight, take cover, drive cars and ride horses. It plays Mixamo clips too, and can save the moving scene as a single web page. [Watch 24 scenes move in your browser](https://cykaan.github.io/kimilti/). Latest release: [v1.1.0](https://github.com/cykaan/kimilti/releases/tag/v1.1.0). *(open source)*
+- **[Fl0wers](https://github.com/cykaan/fl0wers)**: a tiny Rust engine that builds game levels from real map data (OpenStreetMap, street photos, terrain), with buildings that follow their real shapes. Lately: truer coasts and islands (Ortaköy, Venice), monuments, churches, and tall buildings in Turkey's historic quarters. Latest release: [v0.11.1](https://github.com/cykaan/fl0wers/releases/tag/v0.11.1). *(open source)*
 - **[Brug Bonks](https://github.com/cykaan/brug)**: an AI code reviewer for GitHub. It reads every push and pull request, comments on the line that is wrong, and bonks one villager per bug. Live on the [GitHub Marketplace](https://github.com/marketplace/actions/brug-bonks). *(open source)*
 - **[Tellforge](https://github.com/cykaan/tellforge)** (formerly Rustreal): tell it the game, it forges it. A tiny, fast Rust game engine that builds browser games from plain words (Turkish, English or Ukrainian) on real maps, with no AI model, using what Sculta-TR, Fl0wers and kımıltı make. *(open source)*
 - **[rust2rattle](https://github.com/cykaan/rust2rattle)**: gets a Rust project ready for Rattle. It moves the code that touches the outside world into a thin shell and keeps the pure core provable. Built next to [rattle-tr](https://github.com/cykaan/rattle-tr), my Turkish fork of the language. *(open source)*
 
 ## 🛠️ Giving Back
+
+<img src="giving-back.svg" alt="Giving Back: at night I slip into other people's repos, fix what's broken and leave quietly. No alarms, just merged pull requests." width="100%">
 
 Merged fixes so far, sent in batches.
 
@@ -45,8 +47,8 @@ Merged fixes so far, sent in batches.
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter in Rust: parser errors |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI-slop detector rules: HTML read in any case, focus-ring false alarms |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | piece-by-piece rewrite to Rust: Python environment reads it missed |
-| [Amber](https://github.com/amber-lang/amber) | language that compiles to Bash, Ksh and Zsh: Ksh output, text quoting and escaping, `~` in import paths |
-| [lumen](https://github.com/lucid-softworks/lumen) | JavaScript engine in Rust: event streams, WebSocket headers, DNS checks, text decoding |
+| [Amber](https://github.com/amber-lang/amber) | language that compiles to Bash, Ksh and Zsh: Ksh output, text quoting and escaping, `~` in import paths, type checks that skipped side effects |
+| [lumen](https://github.com/lucid-softworks/lumen) | JavaScript engine in Rust: fetch bodies, event streams, WebSocket headers, message channels, file errors, DNS checks, text decoding |
 | [gpui-kit](https://github.com/longbridge/gpui-kit), [nsh](https://github.com/longbridge/nsh) | Rust desktop and native UI frameworks: text input, number stepping, CSS units and colors |
 | [rustfs](https://github.com/rustfs/rustfs) | S3-compatible storage: trusted-proxy IP checks |
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | native Teams client: CalDAV meeting times and organizers |
