@@ -45,11 +45,13 @@ Merged fixes so far, sent in batches.
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter in Rust: parser errors |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI-slop detector rules: HTML read in any case, focus-ring false alarms |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | piece-by-piece rewrite to Rust: Python environment reads it missed |
-| [Amber](https://github.com/amber-lang/amber) | language that compiles to Bash, Ksh and Zsh: Ksh output, `~` in import paths |
+| [Amber](https://github.com/amber-lang/amber) | language that compiles to Bash, Ksh and Zsh: Ksh output, text quoting and escaping, `~` in import paths |
+| [lumen](https://github.com/lucid-softworks/lumen) | JavaScript engine in Rust: event streams, WebSocket headers, DNS checks, text decoding |
 | [gpui-kit](https://github.com/longbridge/gpui-kit), [nsh](https://github.com/longbridge/nsh) | Rust desktop and native UI frameworks: text input, number stepping, CSS units and colors |
 | [rustfs](https://github.com/rustfs/rustfs) | S3-compatible storage: trusted-proxy IP checks |
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | native Teams client: CalDAV meeting times and organizers |
 | [RustGIS](https://github.com/opengeos/RustGIS) | GIS data readers: GPX and GeoRSS details |
+| [RepoBrain](https://github.com/study8677/repobrain) | local code context for AI agents: setup commands for folders with spaces in the name |
 | [baco-scanner](https://github.com/CodeAtCode/baco-scanner) | security scanner: documentation corrections |
 
 ## 🤝 Open Source
