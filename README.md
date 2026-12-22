@@ -7,8 +7,8 @@
 # KAAN // cykaan
 
 **Young, wild & free.**
-Not a coder by trade, a builder by habit. I design the tools and ship them with AI: 3D software, a Rust game engine, games and apps. When I'm not building my own, I'm fixing bugs in open source.
-*Meslekten kodcu değilim, alışkanlıktan üreticiyim. Araçları ben tasarlıyorum, yapay zekâyla hayata geçiriyorum: 3D yazılımlar, Rust oyun motoru, oyunlar ve uygulamalar. Kendi projelerimle uğraşmadığımda açık kaynakta hata kovalıyorum.*
+Not a coder by trade, a builder by habit. I design the tools and ship them with AI: a Rust engine that turns plain words into browser games, a level builder fed by real maps, an animation tool, and a code reviewer on the GitHub Marketplace. When I'm not on my own projects, I'm fixing bugs in other people's: security scanners, programming languages, desktop frameworks.
+*Meslekten kodcu değilim, alışkanlıktan üreticiyim. Araçları ben tasarlıyorum, yapay zekâyla hayata geçiriyorum: düz cümleyi tarayıcı oyununa çeviren bir Rust motoru, gerçek haritalardan bölüm kuran bir araç, bir animasyon aracı ve GitHub Marketplace'te bir kod inceleyici. Kendi projelerimle uğraşmadığımda başkalarınınkinde hata kovalıyorum: güvenlik tarayıcıları, programlama dilleri, masaüstü arayüzleri.*
 
 [![X](https://img.shields.io/badge/X-@themightybok-FFBE6A?logo=x&logoColor=black&labelColor=2B1D3F)](https://x.com/themightybok)
 [![Sculta-TR](https://img.shields.io/badge/Sculta--TR-sculta%20fork-FFBE6A?logo=github&logoColor=white&labelColor=2B1D3F)](https://github.com/cykaan/sculta-tr)
