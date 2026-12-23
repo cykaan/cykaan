@@ -54,6 +54,7 @@ Merged fixes so far, sent in batches.
 | [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | native Teams client: CalDAV meeting times and organizers |
 | [RustGIS](https://github.com/opengeos/RustGIS) | GIS data readers: GPX and GeoRSS details |
 | [RepoBrain](https://github.com/study8677/repobrain) | local code context for AI agents: setup commands for folders with spaces in the name |
+| [Aletheore](https://github.com/Aletheore/Aletheore) | code audit tool: package names and versions read for vulnerability checks (npm, Cargo, RubyGems, Swift) |
 | [baco-scanner](https://github.com/CodeAtCode/baco-scanner) | security scanner: documentation corrections |
 
 ## 🤝 Open Source
