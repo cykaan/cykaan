@@ -56,6 +56,7 @@ Merged fixes so far, sent in batches.
 | [RepoBrain](https://github.com/study8677/repobrain) | local code context for AI agents: setup commands for folders with spaces in the name |
 | [Aletheore](https://github.com/Aletheore/Aletheore) | code audit tool: package names and versions read for vulnerability checks (npm, Cargo, RubyGems, Swift) |
 | [vfox](https://github.com/version-fox/vfox) | version manager for Java, Node.js, Go and more: archive downloads and self-upgrade |
+| [ojg](https://github.com/ohler55/ojg) | JSON library for Go: fixes in its script functions and their docs |
 | [capacitor-foldable](https://github.com/erkamyaman/capacitor-foldable) | foldable-screen plugin for mobile apps: fold area in CSS, Ionic tabs and overlays, install docs |
 | [baco-scanner](https://github.com/CodeAtCode/baco-scanner) | security scanner: documentation corrections |
 
